@@ -4,7 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Grass Studio</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<meta name="description" content="Grass Studio: stories and games. Home of The Last Ember.">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -23,22 +27,40 @@
 
 <main>
 <section class="view" id="select" aria-labelledby="sel-title">
-  <p class="eyebrow">Grass Studio</p>
-  <h1 id="sel-title">Choose your path</h1>
-  <nav class="choices" aria-label="Audience">
-    <a class="choice" href="#/reader"><b>READER</b><span>The worlds in print</span></a>
-    <a class="choice" href="#/player"><b>PLAYER</b><span>The worlds in play</span></a>
+  <header class="bar">
+    <a class="logo" href="#/select"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V9M12 14C6 14 4 10 4 6c5 0 8 3 8 8ZM12 11c0-4 3-7 8-7 0 4-3 7-8 7Z"/></svg>Grass Studio</a>
+    <nav aria-label="Main"><a href="#/reader">Reader</a><a href="#/player">Player</a><a href="https://www.instagram.com/grass.stu/" rel="noopener">Instagram</a><a href="https://www.linkedin.com/company/grass-studio-co/" rel="noopener">LinkedIn</a></nav>
+  </header>
+
+  <div class="hero">
+    <img class="hero-bg" src="/the-last-ember/assets/the-last-ember-background-1536.jpg" srcset="/the-last-ember/assets/the-last-ember-background-900.jpg 900w, /the-last-ember/assets/the-last-ember-background-1536.jpg 1536w" sizes="100vw" alt="" fetchpriority="high">
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <p class="tag">Featured series</p>
+      <h1 id="sel-title">The Last<br>Ember</h1>
+      <p class="by">By Walid Bahri Menad</p>
+      <div class="cta"><a class="btn" href="/the-last-ember/">Enter the series</a><a class="btn ghost" href="/the-last-ember/#archive">Open the archive</a></div>
+    </div>
+    <img class="hero-cover" src="/the-last-ember/assets/the-last-ember-cover-900.webp" width="900" height="1273" alt="Official cover of The Last Ember series: distressed black title lettering over a dusty city skyline.">
+  </div>
+
+  <nav class="tiles" aria-label="Audience">
+    <a class="tile" href="#/reader"><span class="tile-k">Reader</span><span class="tile-d">The worlds in print</span></a>
+    <a class="tile" href="#/player"><span class="tile-k">Player</span><span class="tile-d">The worlds in play</span></a>
   </nav>
+
+  <footer class="foot"><span>© Grass Studio</span><a href="https://www.instagram.com/grass.stu/" rel="noopener">Instagram</a><a href="https://www.linkedin.com/company/grass-studio-co/" rel="noopener">LinkedIn</a></footer>
 </section>
 
-<section class="view" id="reader" aria-labelledby="lib-title">
-  <div class="top"><a class="brand" href="#/select">Grass Studio</a><a href="#/select">← Back</a></div>
-  <div class="lib-head"><p class="eyebrow">Reader</p><h2 id="lib-title">The Library</h2></div>
+<section class="view page" id="reader" aria-labelledby="lib-title">
+  <header class="bar"><a class="logo" href="#/select">Grass Studio</a><nav><a href="#/select">Back</a></nav></header>
+  <div class="page-head"><h2 id="lib-title">The Library</h2><p>Every series published by Grass Studio.</p></div>
   <div class="grid" id="grid"></div>
 </section>
 
-<section class="view" id="player" aria-label="Player">
-  <div class="top"><a class="brand" href="#/select">Grass Studio</a><a href="#/select">← Back</a></div>
+<section class="view page" id="player" aria-labelledby="ply-title">
+  <header class="bar"><a class="logo" href="#/select">Grass Studio</a><nav><a href="#/select">Back</a></nav></header>
+  <div class="page-head"><h2 id="ply-title">The Games</h2><p>No games are released yet. Follow the studio on Instagram or LinkedIn for news.</p></div>
 </section>
 </main>
 

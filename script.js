@@ -11,7 +11,7 @@ var timer=null;
 
 function buildGrid(){
   $("grid").innerHTML=SERIES.map(function(s){
-    return '<a class="card" href="'+s.href+'" aria-label="Open series: '+s.title+'"><div class="cover"><img src="'+s.cover+'" alt="'+s.alt+'" loading="lazy"></div><h3>'+s.title+'</h3><span class="hint">Open series →</span></a>';
+    return '<a class="card" href="'+s.href+'" aria-label="Open series: '+s.title+'"><div class="cover"><img src="'+s.cover+'" alt="'+s.alt+'" loading="lazy"></div><h3>'+s.title+'</h3><span class="hint">Open series</span></a>';
   }).join("");
 }
 function show(id){
